@@ -1,0 +1,137 @@
+<!doctype html><html lang="es-AR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nexo · Logística en Córdoba</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f9;color:#152844;font:14px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}button,select,input{font:inherit;cursor:pointer}button,select{background:white;color:inherit;border:1px solid #dbe1ec;border-radius:9px;padding:10px 13px;font-size:13px;font-weight:600}button:hover,select:hover{border-color:#6180ba}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #6297fa}header{background:#10213c;color:white}.row,header>div,.spread{display:flex;align-items:center;gap:10px}.spread,header>div{justify-content:space-between}header>div,main{max-width:1590px;margin:auto;padding:0 3%}header>div{height:65px}.brand{font-size:24px;letter-spacing:-1px;font-weight:800}.brand small{color:#c5cfdf;font-weight:500;font-size:14px;letter-spacing:0;border-left:1px solid #455369;padding-left:18px;margin-left:8px}header button{background:#203552;border-color:#3b4d65;color:white}.yellow{background:#ffdb41;color:#17283c;border-color:transparent}.yellow:hover{background:#ffcf1c}main{padding-bottom:45px}.top{margin:24px 0 19px}h1,h2,h3,p{margin:0}h1{font-size:clamp(23px,2vw,31px);letter-spacing:-1px}h2{font-size:16px;letter-spacing:-.35px}h3,.cap{font-size:11px;text-transform:uppercase;letter-spacing:1.1px;font-weight:700;color:#62748e}p,small,.muted{color:#60708a;font-size:13px;line-height:1.5}.top p{margin-top:5px}.layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:18px;align-items:start}.card{background:white;border:1px solid #dfe4ed;border-radius:15px;box-shadow:0 2px 4px #142d5004;overflow:hidden}.panel{padding:18px}.block{margin-top:17px;border-top:1px solid #e8ecf2;padding-top:16px}.plain{padding:3px;background:none;color:#225ccc;border:none}.plain:hover{text-decoration:underline}.field{margin-top:14px;display:block;font-size:13px;font-weight:500}.field b{color:#1e58bf;font-size:13px}.field input{margin:10px 0 4px;width:100%;display:block;accent-color:#2866e4;height:5px}select{width:100%}.panel select{margin-top:10px}.toggle{font-weight:600;font-size:13px;display:flex;align-items:center;justify-content:space-between;gap:5px}.toggle input{width:32px;height:18px;appearance:none;background:#bac6d9;border-radius:15px;margin:0;flex-shrink:0}.toggle input:before{display:block;content:'';background:white;border-radius:50%;height:14px;width:14px;margin:2px}.toggle input:checked{background:#2364e8}.toggle input:checked:before{transform:translateX(14px)}.panel p{margin-top:7px;font-size:12px}.blue{background:#225fd5;color:white;border:0}.blue:hover{background:#1447ab}.panel .blue{margin-top:14px;width:100%}.kpis,.mid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.kpi{padding:16px 17px}.kpi .row{gap:7px;font-size:13px;color:#51647f;font-weight:550}.value{font-size:clamp(25px,2.1vw,35px);font-weight:700;letter-spacing:-1.2px;margin:9px 0 6px}.delta{font-size:12px;font-weight:600}.mid{grid-template-columns:minmax(0,1.75fr) minmax(306px,1fr);margin-top:15px}.head{padding:16px 17px}.mapbox{position:relative;background:#e7edf0;overflow:hidden;min-height:330px;flex:1}.mapbox svg{display:block;width:100%;height:100%;position:absolute}.map{display:flex;flex-direction:column}.legend{font-size:11px;gap:13px;padding:12px 16px;flex-wrap:wrap}.dot{display:inline-block;width:8px;height:8px;margin-right:5px;border-radius:50%;background:var(--c)}.pin{position:absolute;transform:translate(-50%,-50%);border:3px solid white;color:white;background:var(--c);width:34px;height:34px;border-radius:50%;box-shadow:0 2px 6px #12274747;padding:0;font-size:14px}.pin.on{outline:3px solid #182e50;z-index:3}.pin:hover{z-index:5;border-color:#ffe45a}.pin span{position:absolute;top:34px;left:50%;transform:translateX(-50%);background:white;border-radius:5px;box-shadow:0 1px 4px #31415b22;font-size:11px;font-weight:650;padding:4px 6px;color:#142946;white-space:nowrap}.pin.on span{background:#142946;color:white}.pill{font-size:11px;background:#edf3ff;color:#275ac1;padding:5px 9px;border-radius:8px;font-weight:600}.shops{padding:0 14px 13px}.shop{display:grid;grid-template-columns:1fr 55px 54px;text-align:right;align-items:center;gap:6px;width:100%;border:1px solid transparent;font-size:12px;padding:11px 7px}.shop>:first-child{text-align:left}.shop.on{background:#eef4ff;border-color:#cddfff}.shop .num{color:white;padding:4px 6px;border-radius:6px;font-size:11px;margin-right:7px}.shops .cap{font-size:10px;padding-top:0}.detail{margin-top:7px;background:#f4f7fb;padding:12px;border-radius:9px;font-size:12px;line-height:1.6}.timeline{margin-top:15px;padding:15px 19px}.timeline svg{width:100%;height:85px;display:block}.play{width:32px;padding:7px}.time{font-size:18px;letter-spacing:-.5px}.hint{margin-top:15px;background:#fff8da;border:1px solid #f0e1a4;border-radius:12px;padding:14px 17px;line-height:1.5;font-size:13px}.modes{background:#e5eaf2;padding:4px;border-radius:10px;gap:1px}.modes button{background:none;border:none;font-size:12px;padding:9px 12px}.modes .on{background:white;box-shadow:0 1px 4px #1d355522;color:#1e55bd}.small{font-size:11px}dialog{width:min(580px,94vw);border:0;padding:26px;color:inherit;border-radius:16px}dialog::backdrop{background:#0c1c36aa}dialog p{margin:13px 0;font-size:14px}dialog h3{margin-top:19px}.track{width:100%;accent-color:#215bd8;margin:0}.route{stroke-dasharray:5 5;animation:dash 8s linear infinite}@keyframes dash{to{stroke-dashoffset:-100}}.base{font-size:11px;color:#667997;margin-top:4px}.kpi svg{color:#3066cb}.clockrow{flex-wrap:wrap}footer{margin-top:16px}.mapbox .north{position:absolute;right:12px;top:10px;text-align:center;font-size:11px;font-weight:700;color:#456}
+@media(max-width:1120px){.layout{grid-template-columns:235px minmax(0,1fr);gap:12px}.mid{grid-template-columns:1fr 290px}.kpi{padding:12px 9px}.kpi .row{font-size:12px}.kpi svg{display:none}.modes button{padding:8px}.panel{padding:14px}.top{flex-wrap:wrap}.pin span{font-size:10px}}
+@media(max-width:935px){.mid{grid-template-columns:1fr}.mapbox{min-height:355px}.kpis{grid-template-columns:1fr 1fr}.brand small{display:none}}
+@media(max-width:660px){.layout{display:flex;flex-direction:column}.layout>*{width:100%}.panel .fields{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}.modes{flex-wrap:wrap}.top{margin:15px 0}.top .row{gap:2px}.mapbox{min-height:300px}.pin{width:28px;height:28px}.pin span{top:27px}.kpi{padding:13px}.head{padding:14px}.brand{font-size:19px}header button{padding:8px;font-size:11px}.clockrow{gap:5px}.timeline{padding:12px}.panel.fold .body{display:none}#fold{display:block!important}.modes button{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.route{animation:none}}
+</style>
+<header><div><div class="brand row"><svg width="32" height="32" viewBox="0 0 32 32"><path fill="#ffdb41" d="M2 8 16 1l14 7-14 7zM2 11l12 6v14L2 24zm16 6 12-6v13l-12 7z"/></svg>Nexo<small>Simulador de última milla</small></div><div class="row"><button id="help">Cómo funciona</button><button class="yellow" id="csv">↓ Exportar CSV</button></div></div></header>
+<main><div class="spread top"><div><h1>Operación en Córdoba Capital</h1><p>6 tiendas ficticias · Turno de 18 a 22 h · Objetivo de entrega en 30 min</p></div><div class="row modes" id="modes"></div></div>
+<div class="layout"><aside class="panel card fold" id="panel"><div class="spread"><h2>Parámetros</h2><button id="fold" class="plain" style="display:none">Mostrar</button><button class="plain" id="reset">Restablecer</button></div><div class="body"><div class="block"><h3>Red de tiendas</h3><div class="fields" id="net"></div></div>
+<div class="block"><h3>Recursos por tienda</h3><select id="shop" aria-label="Elegir tienda"></select><div class="fields" id="loc"></div><p id="resource"></p></div>
+<div class="block"><label class="toggle">Redistribuir pedidos<input type="checkbox" id="balance"></label><p>Deriva pedidos a otra tienda si puede entregarlos al menos 2 minutos antes.</p><button id="opt" class="blue">Probar redistribución</button></div>
+<div class="block"><div class="spread"><h3>Comparación</h3><button class="plain" id="save">Fijar base</button></div><p id="ref"></p><button class="plain" id="original">Usar base normal</button></div></div></aside>
+<section><div class="kpis" id="kpis"></div>
+<div class="mid"><div class="card map"><div class="spread head"><h2>Mapa de despachos</h2><span class="pill" id="moving"></span></div>
+<div class="mapbox" id="map"><svg viewBox="0 0 720 408" preserveAspectRatio="none" aria-hidden="true" id="geo"><defs><pattern id="grid" width="25" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(-13)"><rect width="25" height="18" fill="#e1e8eb"/><path d="M0 18V0H25" fill="none" stroke="#fafafa" stroke-width="3"/></pattern><pattern id="grid2" href="#grid" patternTransform="rotate(22)"/><pattern id="grid3" href="#grid" patternTransform="rotate(3)"/></defs>
+<rect width="720" height="408" fill="url(#grid)"/><path d="M0 0H720V110L505 194 233 121 0 217Z" fill="url(#grid2)"/><path d="M360 215L720 97V408H395Z" fill="url(#grid3)"/>
+<g fill="#bfe0c9"><path d="M0 46l95 40 10 36-37 22L0 115Z"/><path d="M376 269l34-15 64 31-39 42-44-18Z"/><path d="M503 0l-28 50 59 12 25-62M0 318l75 1-24 89H0M569 311l58-8 28 45-51 30Z"/></g>
+<path d="M-20 70Q65 83 81 125T175 171Q222 196 259 193T341 225Q385 247 412 207T479 185Q538 174 565 227T635 260T739 304" stroke="#8acbdf" fill="none" stroke-width="7"/>
+<g id="roads" fill="none" stroke-linejoin="round"><path d="M-10 18L170 104 344 218 578 408M-5 290L348 222 706 99M38 410L239 256 361 216 718 213M190 0L343 220 406 411M410 -5L379 146 349 221 300 408M0 214L356 226 720 382M140 408L359 225 632 0M290 -6L319 123 291 277 207 411M540 0L489 164 508 296 495 410M0 359L711 290M22 152L297 119 455 140 722 39"/><path d="M96 118Q145 15 283 22L453 40Q612 58 636 182L624 265Q599 380 470 389L266 375Q128 353 86 242Z"/></g>
+<style>#roads{stroke:#c8d2d9;stroke-width:7}</style><use href="#roads" style="stroke:white;stroke-width:4"/>
+<g fill="#72869b" font-size="12" font-family="Arial" letter-spacing="1"><text x="225" y="61">CERRO</text><text x="531" y="62">PUEYRREDÓN</text><text x="50" y="236">ALTO ALBERDI</text><text x="290" y="380">VILLA EL LIBERTADOR</text><text x="519" y="340">FERREYRA</text><text x="320" y="236" font-weight="bold" fill="#486284" font-size="16">CÓRDOBA</text><text x="385" y="304" font-size="10">SARMIENTO</text><text x="190" y="210" fill="#3386a7" transform="rotate(11 190 210)">Río Suquía</text></g><g id="paths"></g></svg><div class="north">▲<br>N</div><div id="pins"></div></div>
+<div class="row legend"><span><i class="dot" style="--c:#008574"></i>En objetivo</span><span><i class="dot" style="--c:#b56a00"></i>En alerta</span><span><i class="dot" style="--c:#d3414d"></i>Crítica</span><span class="muted small">Mapa esquemático</span></div></div>
+<div class="card"><div class="head spread"><h2>Desempeño por tienda</h2></div><div class="shops"><div class="shop cap"><span>Tienda</span><span>Pedidos</span><span>≤30 m</span></div><div id="rows"></div><div id="detail" class="detail"></div></div></div></div>
+<div class="timeline card"><div class="spread clockrow"><div class="row"><button id="play" class="play blue" aria-label="Reproducir o pausar">▶</button><b class="time" id="time"></b><h2>Flujo de pedidos</h2></div><div class="row small"><span><i class="dot" style="--c:#2764df"></i>Ingresan</span><span><i class="dot" style="--c:#009782"></i>Entregados</span><select id="speed" aria-label="Velocidad"><option value="1">1×</option><option value="3">3×</option><option value="8">8×</option></select></div></div><svg viewBox="0 0 960 95" preserveAspectRatio="none" id="chart"></svg><input type="range" id="clock" class="track" min="0" max="240" value="135" aria-label="Minuto del turno"><div class="spread small muted" id="ticks"></div><p id="live"></p></div>
+<div id="hint" class="hint"></div><footer class="spread"><small>Datos sintéticos · Los indicadores resumen el turno completo. El reloj controla el mapa y las colas.</small><button id="demo">Ejemplo guiado</button></footer></section></div></main>
+<dialog id="dialog"><form method="dialog"><div class="spread"><h2 id="heading"></h2><button>Cerrar ×</button></div></form><div id="copy"></div></dialog>
+<script>
+const $=x=>document.getElementById(x), names=['Argüello','Alta Córdoba','General Paz','Alberdi','Nueva Córdoba','San Vicente'],coords=[[113,78],[345,99],[508,152],[207,228],[346,286],[547,259]],weights=[.13,.16,.16,.15,.24,.16],colors=['#008574','#b56a00','#d3414d'],initial={demand:100,peak:25,traffic:0,speed:22,prep:7,balance:false,staff:[3,3,3,3,4,3],riders:[6,7,7,7,10,7],absent:Array(6).fill(0)}, clone=o=>JSON.parse(JSON.stringify(o))
+let cfg=clone(initial),base=clone(initial),sel=4,mode=0,run,ref,refName='Normal',timer,extra,alternative
+function rng(){let seed=45239;return ()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296)}
+const sum=a=>a.reduce((s,x)=>s+x,0),avg=a=>sum(a)/(a.length||1),fmt=(n,d=1)=>n.toFixed(d).replace('.',','),time=t=>String((18+Math.floor(t/60))%24).padStart(2,'0')+':'+String(Math.floor(t%60)).padStart(2,'0'),col=n=>colors[n>=95?0:n>=85?1:2]
+function simulate(c){
+ const rand=rng(),jobs=[],stores=names.map((name,i)=>({name,p:Array(c.staff[i]-c.absent[i]).fill(0),r:Array(c.riders[i]).fill(0),items:[]}))
+ let total=0
+ for(let minute=0;minute<240;minute++){
+ total+=c.demand/60*(minute>=90&&minute<180?1+c.peak/100:1)
+ while(jobs.length<Math.floor(total+1e-7)){
+ let u=rand(),i=0;while(i<5&&u>weights[i])u-=weights[i++]
+ let a=rand()*6.283,r=0.3+1.8*Math.sqrt(rand()),x=coords[i][0]+Math.cos(a)*r*38,y=coords[i][1]+Math.sin(a)*r*38
+ let start=minute+rand(),units=1+Math.floor(rand()*12),p=c.prep*(.45+units*.55/6.5),factor=(1+c.traffic/100)*(.85+.3*rand())
+ jobs.push({i,x,y,start,p,units,factor})
+ }}
+ jobs.sort((a,b)=>a.start-b.start)
+ for(const j of jobs){
+ function estimate(k){
+ let s=stores[k],pi=s.p.indexOf(Math.min(...s.p)),ri=s.r.indexOf(Math.min(...s.r)),t=Math.max(j.start,s.p[pi]),ready=t+j.p,depart=Math.max(ready,s.r[ri]),km=Math.hypot(coords[k][0]-j.x,coords[k][1]-j.y)/38*1.23,ride=km*60/c.speed*j.factor,end=depart+ride+2
+ return {k,pi,ri,t,ready,depart,end,km,back:end+ride}
+ }
+ let b=estimate(j.i)
+ if(c.balance){let first=b.end;for(let k=0;k<6;k++){let q=estimate(k);if(q.km<=5&&q.end<=first-2&&q.end<b.end)b=q}}
+ Object.assign(j,b);const s=stores[b.k];s.p[b.pi]=b.ready;s.r[b.ri]=b.back;s.items.push(j)
+ }
+ function stats(a){let n=a.length;return {n,ontime:100*a.filter(j=>j.end-j.start<=30).length/(n||1),duration:avg(a.map(j=>j.end-j.start)),wp:avg(a.map(j=>j.t-j.start)),wr:avg(a.map(j=>j.depart-j.ready))}}
+ let labor=sum(stores.map(s=>sum([...s.p,...s.r].map(t=>Math.max(240,t)/60))))*5
+ return {...stats(jobs),jobs,stores:stores.map(s=>({...s,...stats(s.items)})),cost:(labor+sum(jobs.map(j=>j.km*2))*.2)/jobs.length,rerouted:jobs.filter(j=>j.i!=j.k).length}
+}
+const presets=['Normal','Pico +45%','Ausencias','Viernes crítico']
+function preset(i){mode=i;cfg=clone(initial);if(i===1||i===3)cfg.peak=45;if(i>=2){cfg.absent[4]=2;cfg.absent[1]=1}if(i===3)cfg.traffic=30;update()}
+function fields(id,list){$(id).innerHTML=list.map(([key,title,min,max,step,suffix])=>'<label class="field"><span class="spread">'+title+'<b id="'+key+'Val"></b></span><input type="range" aria-label="'+title+'" id="'+key+'" min="'+min+'" max="'+max+'" step="'+step+'"></label>').join('')
+ for(let [key,title,min,max,step,suffix] of list){let el=$(key);el.dataset.suffix=suffix;el.dataset.group=id;el.oninput=()=>{if(id==='net')cfg[key]=+el.value;else cfg[key][sel]=+el.value;cfg.absent[sel]=Math.min(cfg.staff[sel]-1,cfg.absent[sel]);mode=-1;update()}}
+}
+fields('net',[['demand','Pedidos por hora',40,180,5,''],['peak','Pico 19:30 – 21:00',0,100,5,'%'],['traffic','Demora por tráfico',0,80,5,'%'],['speed','Velocidad de reparto',12,35,1,' km/h'],['prep','Preparación media',3,15,1,' min']])
+fields('loc',[['staff','Preparadores',1,10,1,''],['absent','Ausentes',0,5,1,''],['riders','Repartidores',1,18,1,'']])
+$('shop').innerHTML=names.map((n,i)=>'<option value="'+i+'">'+(i+1)+' · '+n+'</option>').join('')
+$('shop').onchange=e=>choose(+e.target.value)
+function choose(i){sel=i;controls();table();frame()}
+function controls(){
+ $('shop').value=sel;$('absent').max=cfg.staff[sel]-1;$('absent').disabled=cfg.staff[sel]===1
+ document.querySelectorAll('.field input').forEach(el=>{el.value=el.dataset.group==='net'?cfg[el.id]:cfg[el.id][sel];$(el.id+'Val').textContent=el.value+el.dataset.suffix})
+ $('balance').checked=cfg.balance;$('opt').textContent=cfg.balance?'Volver a zonas fijas':'Probar redistribución'
+ $('resource').textContent=(sum(cfg.staff)-sum(cfg.absent))+' preparadores activos y '+sum(cfg.riders)+' repartidores en la red.'
+ $('ref').textContent=refName+' · '+ref.n+' pedidos · '+fmt(ref.ontime)+'% a tiempo.'
+}
+$('modes').innerHTML=presets.map((n,i)=>'<button onclick="preset('+i+')">'+n+'</button>').join('')
+const icons=['M3 7 12 2 21 7V17L12 22 3 17ZM3 7 12 12 21 7M12 12V22','M22 12A10 10 0 1 1 2 12 10 10 0 1 1 22 12M12 6V12L16 14','M21 12A9 9 0 1 1 12 3M8 11 12 15 22 4','M18 6H9A3 3 0 0 0 9 12H15A3 3 0 0 1 15 18H5M12 2V22']
+function update(){
+ run=simulate(cfg);ref=simulate(base);alternative=simulate({...cfg,balance:!cfg.balance});controls()
+ Array.from($('modes').children).forEach((b,i)=>b.classList.toggle('on',i===mode))
+ $('kpis').innerHTML=[['Pedidos','n',0,'','',0],['Tiempo medio','duration',1,' min',' min',-1],['A tiempo','ontime',1,'%',' pp',1],['Costo / pedido','cost',2,'',' USD',-1]].map(([label,key,d,u,du,better],i)=>{
+ let delta=+(run[key]-ref[key]).toFixed(d),prefix=i===3?'US$ ':''
+ return '<div class="card kpi"><div class="row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="'+icons[i]+'"/></svg>'+label+'</div><div class="value">'+prefix+fmt(run[key],d)+u+'</div><div class="delta" style="color:'+(delta*better>0?colors[0]:delta*better<0?colors[2]:'#60708a')+'">'+(delta>0?'+':'')+fmt(delta,d)+du+' vs. base</div><div class="base">Base · '+prefix+fmt(ref[key],d)+u+'</div></div>'}).join('')
+ table();plot();frame()
+ let tight=run.stores.reduce((a,b)=>a.wp+a.wr>b.wp+b.wr?a:b),gain=alternative.ontime-run.ontime
+ $('hint').innerHTML='<b>'+(tight.wp+tight.wr<1?'Red estable':tight.name+' · mayor espera')+'</b> &nbsp; '+(tight.wp+tight.wr<1?'Todas las tiendas promedian menos de un minuto en cola.': 'En promedio se esperan '+fmt(tight.wp)+' min para preparar y '+fmt(tight.wr)+' min para despachar. Probá reforzar '+(tight.wp>tight.wr?'la preparación':'el reparto')+' en esa tienda.')+' '+(cfg.balance?'Con zonas fijas':'Al redistribuir')+', las entregas a tiempo '+(Math.abs(gain)<.05?'no cambian.':(gain>0?'suben ':'bajan ')+fmt(Math.abs(gain))+' puntos porcentuales.')+' Pedidos derivados en el escenario actual: '+run.rerouted+'.'
+}
+function table(){
+ $('rows').innerHTML=run.stores.map((s,i)=>'<button class="shop '+(sel===i?'on':'')+'" onclick="choose('+i+')"><span><span class="num" style="background:'+col(s.ontime)+'">'+(i+1)+'</span>'+s.name+'</span><span>'+s.n+'</span><span style="color:'+col(s.ontime)+'">'+fmt(s.ontime,1)+'%</span></button>').join('')
+ $('pins').innerHTML=run.stores.map((s,i)=>'<button onclick="choose('+i+')" class="pin '+(sel===i?'on':'')+'" style="--c:'+col(s.ontime)+';left:'+coords[i][0]/7.2+'%;top:'+coords[i][1]/4.08+'%">'+(i+1)+'<span>'+s.name+'</span></button>').join('')
+}
+function plot(){
+ let a=[0,1].map(()=>Array(16).fill(0));for(let j of run.jobs){a[0][Math.floor(j.start/15)]++;if(j.end<240)a[1][Math.floor(j.end/15)]++}
+ let max=Math.max(...a.flat()),html=''
+ for(let i=0;i<16;i++)for(let k=0;k<2;k++){let v=a[k][i],h=73*v/max;html+='<rect x="'+(i*60+10+k*20)+'" y="'+(90-h)+'" width="17" height="'+h+'" rx="3" fill="'+(k?'#009782':'#3674e9')+'"><title>'+time(i*15)+' · '+v+(k?' entregados':' ingresos')+'</title></rect>'}
+ $('chart').innerHTML=html+'<path id="cursor" stroke="#142846" stroke-width="2"/>'
+ $('ticks').innerHTML=[0,60,120,180,240].map(t=>'<span>'+time(t)+'</span>').join('')
+}
+function frame(){
+ let m=+$('clock').value;$('time').textContent=time(m);$('cursor').setAttribute('d','M'+(4*m)+' 0v95')
+ let a=run.jobs.filter(j=>j.start<=m),done=a.filter(j=>j.end<=m).length,on=a.filter(j=>j.depart<=m&&j.end>m),s=run.stores[sel],q=s.items.filter(j=>j.start<=m&&j.depart>m),wp=q.filter(j=>j.t>m).length,wr=q.filter(j=>j.ready<=m).length
+ $('detail').innerHTML='<b>'+s.name+' · '+time(m)+'</b><br>'+wp+' en cola · '+(q.length-wp-wr)+' en preparación · '+wr+' listos<br>Turno completo · '+fmt(s.duration)+' min por entrega'
+ $('live').textContent=a.length+' recibidos  ·  '+done+' entregados  ·  '+(a.length-done-on.length)+' en tienda  ·  '+on.length+' en reparto'+(m===240?' · Los pendientes se completan después del cierre.':'')
+ $('moving').textContent=on.length+' en reparto'
+ $('paths').innerHTML=on.map(j=>{let [x,y]=coords[j.k],u=Math.min(1,(m-j.depart)/(j.end-2-j.depart)),color=j.k===sel?'#1554d2':'#507bb5'
+ return '<g opacity="'+(j.k===sel?1:.68)+'"><path d="M'+x+' '+y+'L'+j.x+' '+j.y+'" class="route" stroke="'+color+'" stroke-width="2" fill="none"/><circle cx="'+j.x+'" cy="'+j.y+'" r="3.5" stroke="'+color+'" fill="white" stroke-width="1.5"/><circle cx="'+(x+(j.x-x)*u)+'" cy="'+(y+(j.y-y)*u)+'" r="5" stroke="white" stroke-width="2" fill="'+color+'"/></g>'}).join('')
+}
+$('balance').onchange=$('opt').onclick=()=>{cfg.balance=!cfg.balance;mode=-1;update()}
+$('fold').onclick=()=>{$('fold').textContent=$('panel').classList.toggle('fold')?'Mostrar':'Ocultar'}
+$('save').onclick=()=>{base=clone(cfg);refName=presets[mode]||'Personalizada';update()}
+$('original').onclick=()=>{base=clone(initial);refName='Normal';update()}
+function stop(){clearInterval(timer);timer=null;$('play').textContent='▶'}
+$('clock').oninput=frame
+$('play').onclick=()=>{if(timer)return stop();if(+$('clock').value>=240)$('clock').value=0;$('play').textContent='Ⅱ';timer=setInterval(()=>{$('clock').value=+$('clock').value+ +$('speed').value;frame();if(+$('clock').value>=240)stop()},500)}
+$('reset').onclick=()=>{stop();base=clone(initial);refName='Normal';sel=4;$('clock').value=135;$('speed').value=1;preset(0)}
+function show(title,html){stop();$('heading').textContent=title;$('copy').innerHTML=html;$('dialog').showModal()}
+$('help').onclick=()=>show('Cómo leer la simulación',`
+<p>Proyecto de Francisco Patrito. Proyecto personal de logística aplicada a partir de mi formación en Ingeniería Industrial con datos ficticios. Las tiendas, los costos y las operaciones son ficticios.</p>
+<h3>Demanda y recursos</h3><p>El turno recibe pedidos durante cuatro horas. El pico incrementa la tasa entre las 19:30 y las 21:00. El escenario normal ya incluye un 25% extra en esa franja. Las ausencias afectan solo a preparación. En Viernes crítico faltan dos personas en Nueva Córdoba y una en Alta Córdoba, con pico del 45% y tráfico del 30%.</p>
+<p>Un generador con semilla fija asigna minutos, zonas, canastas de 1 a 12 artículos y destinos sintéticos. Cada tienda dispone de preparadores y repartidores propios. Al llegar el pedido se reserva el primer preparador disponible y luego el primer repartidor libre, en orden de ingreso. Cada viaje lleva un solo pedido. Se incluyen preparación, espera, ida y 2 minutos de entrega. El repartidor vuelve antes de quedar disponible.</p>
+<h3>Geografía y tiempos</h3><p>El mapa es un esquema sin escala cartográfica. En el modelo, 38 unidades de dibujo equivalen a 1 km. Se multiplica la distancia recta por 1,23 para estimar recorridos. El tráfico incrementa el tiempo de viaje, con variación de ±15%. La preparación varía con el tamaño de la canasta e incluye empaque.</p>
+<p>Con redistribución se evalúan tiendas a hasta 5 km de recorrido. Se elige otra si reduce al menos 2 minutos el tiempo estimado de ese pedido. Se supone stock disponible. Esta regla local puede empeorar el resultado global.</p>
+<h3>Indicadores y costos</h3><p>Verde ≥95% en 30 min, ámbar ≥85% y menor a 95%, rojo por debajo de 85%. Los indicadores incluyen todos los pedidos hasta su entrega, aunque superen las 22 h. El gráfico muestra intervalos de 15 min dentro del turno. El mapa muestra solo viajes de ida y entregas en curso.</p>
+<p>Costo ilustrativo por pedido = (USD 5 por hora de cada persona activa, mínimo 4 h y extensión hasta finalizar su trabajo o regreso + USD 0,20 por km de ida y vuelta) / pedidos. No incluye alquiler, cargas laborales ni cancelaciones. Un único escenario reproducible permite comparar decisiones, no pronosticar demanda real.</p>`)
+$('demo').onclick=()=>show('Prueba de escenarios · 2 minutos',`
+<h3>1 · Mostrar el problema</h3><p>Elegí Viernes crítico y usá la base normal para comparar con el turno normal. Llevá el reloj a las 20:45. ¿En qué tienda se acumulan pedidos? Separá la demora antes de preparar de la espera de repartidor.</p>
+<h3>2 · Probar una decisión</h3><p>Elegí Fijar base para conservar el turno crítico. Seleccioná Nueva Córdoba y aumentá la dotación de preparación de 4 a 6 para cubrir dos ausencias. Observá cuánto cambia la puntualidad y el costo por pedido.</p>
+<h3>3 · Comparar alternativas</h3><p>Probá redistribuir pedidos. Si se desplaza la cola hacia despacho, sumá un repartidor. Defendé la opción que mejore el servicio con un costo razonable. Exportá el CSV para justificar la comparación.</p>
+<h3>4 · Explicar los límites</h3><p>Para validar la propuesta en una operación real pediría marcas de tiempo por etapa, turnos, inventario y tiempos de viaje por tienda. Compararía varias jornadas antes de recomendar cambios permanentes.</p>`)
+$('csv').onclick=()=>{
+ let rows=[['Escenario','Tienda','Pedido','Origen','Ingreso_min_desde_18','Articulos','Espera_preparacion_min','Preparacion_min','Espera_reparto_min','Km_ida','Total_min','En_30_min','Costo_medio_red_USD','Personal','Ausentes','Repartidores','Pedidos_h','Pico_pct','Trafico_pct','Velocidad_kmh','Preparacion_base','Redistribucion']]
+ for(let [title,r,c] of [['Actual',run,cfg],['Base',ref,base]])r.jobs.forEach((j,i)=>rows.push([title,names[j.k],i+1,names[j.i],fmt(j.start,2),j.units,fmt(j.t-j.start,2),fmt(j.p,2),fmt(j.depart-j.ready,2),fmt(j.km,2),fmt(j.end-j.start,2),j.end-j.start<=30?'Sí':'No',fmt(r.cost,3),c.staff[j.k],c.absent[j.k],c.riders[j.k],c.demand,c.peak,c.traffic,c.speed,c.prep,c.balance?'Sí':'No']))
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+rows.map(row=>row.join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='Nexo-Cordoba.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+}
+let roads=$('roads').cloneNode(true);roads.removeAttribute('id');roads.style.stroke='white';roads.style.strokeWidth='4';$('geo').querySelector('use').replaceWith(roads)
+preset(3)
+</script></html>
